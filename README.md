@@ -1,48 +1,36 @@
-# Hi there, I'm Shivang Dubey 👋
+# Shivang Dubey
 
-### 👨‍💻 Software Engineer at Shell | AI Enthusiast | Python Developer
+**Software Engineer at Shell** · Bengaluru, India · [shivang63738@gmail.com](mailto:shivang63738@gmail.com) · [LinkedIn](https://www.linkedin.com/in/shivang-dubey-570799190/)
 
-I am a software professional based in **Bengaluru, India**, currently working at **Shell India Markets Pvt Ltd**. While my day-to-day involves navigating the **Salesforce** ecosystem, my passion lies in building intelligent systems with **Python** and exploring the frontiers of **Artificial Intelligence**.
+I build enterprise applications on Salesforce and tools that help engineers find documentation and Salesforce metadata. I have about 3.5 years of software engineering experience. In November 2026, Shell promoted me from Associate Software Engineer to Software Engineer.
 
----
+My current focus is applied AI and Python backend engineering. I'm particularly interested in how AI platforms can use knowledge graphs and LLM-powered retrieval to answer questions about complex systems.
 
-### 🚀 Professional Journey & Focus
-- **Current Role:** Associate Software Engineer @ **Shell** (Since 2023).
-- **Core Expertise:** Salesforce Development & Cloud Solutions.
-- **Deep Diving Into:** Machine Learning, Neural Networks, and Generative AI.
-- **Goal:** Bridging the gap between enterprise CRM solutions and cutting-edge AI.
+## Engineering work at Shell
 
----
+- Modernised more than 50 legacy Salesforce automations.
+- Redesigned Salesforce functionality supporting the Power, Gas and Biomethane businesses.
+- Built two AI agents for engineering teams, one for documentation and one for Salesforce metadata retrieval.
+- Contributed to the initial design of automated pull request validation workflows.
 
-### 🛠️ Tech Stack & Tools
+## Selected public projects
 
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) |
-| **Enterprise** | ![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white) ![Apex](https://img.shields.io/badge/Apex-Cloud-blue?style=for-the-badge) |
-| **AI / Data Science** | ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) |
-| **Cloud & DevOps** | ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) |
+- **[file_lineage](https://github.com/shivang02/file_lineage)** — A Python command-line tool for tracing where a file came from. It tracks operations such as copies and renames, records OpenLineage events and stores relationships in SQLite.
+- **[FaceMouse](https://github.com/shivang02/FaceMouse)** — A hands-free mouse built with Python. It tracks nose movement in a video feed to move the pointer and interprets blink patterns as clicks.
+- **[ScreenScan](https://github.com/shivang02/ScreenScan)** — A Python desktop utility that uses Tesseract OCR to extract text from screen captures and displays it in a Tkinter window.
 
----
+## Technical skills
 
-### 📊 GitHub Stats
-<p align="left">
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=shivang02&layout=compact&theme=tokyonight" alt="Top Langs" height="150px"/>
-</p>
+| Area | Technologies |
+| --- | --- |
+| Salesforce | Sales Cloud, Apex, Lightning Web Components, SOQL, Salesforce Flows |
+| Backend | Python, Go, REST APIs |
+| Applied AI | AI agents, knowledge graphs, LLM-powered information retrieval |
+| Developer productivity | GitHub Actions, CI/CD, pull request validation |
 
----
+## Credentials
 
-### ⚡ Beyond the Code
-- **The M³ Combo:** Huge fan of **M**ovies, **M**anga, and **M**inecraft.
-- **Poetry:** I occasionally vent my creative side through words. You can read my work here: [@itchybrainpoet](https://www.instagram.com/itchybrainpoet/).
-- **Fun Fact:** I believe that any problem can be solved with enough coffee and the right Python library.
+- Salesforce Certified Administrator
+- B.Tech in Computer Science and Engineering with Cloud Computing Honors
 
----
-
-### 📫 Connect with Me
-<p align="left">
-<a href="https://www.linkedin.com/in/shivang-dubey-570799190/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:shivangdubey9900@gmail.com" target="_blank"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>
-
-<img src="https://komarev.com/ghpvc/?username=shivang02&color=blue" alt="visitor counter" align="right"/>
+Outside work, I write poetry and enjoy movies, manga and Minecraft.
